@@ -8,3 +8,11 @@ jobs:
         run: echo "Hello World!"
       - name: Print goodbye
         run: echo "Done - bye!"
+  my-second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run multiple commands
+        run: |
+          echo "First output"
+          echo "Second output"
+          echo "Third output is a charm"
